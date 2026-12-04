@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe Rubi World - Cozy Cafe & Purple Ube Latte</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#FFF8F0;color:#2d1a0e}
+header{background:#2d1a0e;color:white;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+header b{font-size:20px} header b span{color:#C084FC}
+header a{color:white;text-decoration:none;margin-left:14px;font-size:14px}
+.hero{background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200');background-size:cover;background-position:center;color:white;text-align:center;padding:80px 20px}
+.hero h1{font-size:42px;line-height:1.1}.hero h1 span{color:#E9D5FF}
+.hero p{margin:15px 0 25px;opacity:.9}
+.btn{background:#9333EA;color:white;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;border:none}
+.btn2{background:white;color:#2d1a0e;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:700;display:inline-block;margin-left:10px}
+.section{padding:40px 20px;max-width:1000px;margin:auto}
+.section h2{text-align:center;font-size:28px;margin-bottom:5px}
+.sub{text-align:center;color:#777;margin-bottom:25px}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
+.badge{background:white;padding:10px 18px;border-radius:20px;box-shadow:0 2px 10px rgba(0,0,0,.08);font-weight:600;font-size:14px}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.card{background:white;border-radius:18px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,.08)}
+.card img{width:100%;height:180px;object-fit:cover}
+.card div{padding:15px}.card h3{font-size:18px}.card p{color:#777;font-size:13px;margin:6px 0}
+.price{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:18px;color:#9333EA}
+.price a{background:#2d1a0e;color:white;padding:8px 16px;border-radius:20px;text-decoration:none;font-size:13px}
+.about{background:#2d1a0e;color:white;border-radius:20px;padding:30px;text-align:center}
+.about h2{color:#E9D5FF}
+.reviews{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px;text-align:left}
+.review{background:rgba(255,255,255,.1);padding:15px;border-radius:14px;font-size:14px}
+form{background:white;padding:25px;border-radius:20px;box-shadow:0 4px 15px rgba(0,0,0,.08);display:grid;gap:12px}
+input,select{padding:14px;border:1px solid #ddd;border-radius:12px;width:100%;font-size:15px}
+footer{background:#2d1a0e;color:white;text-align:center;padding:25px 20px;margin-top:20px}
+footer a{color:#E9D5FF}
+@media(max-width:600px){.menu,.reviews{grid-template-columns:1fr}.hero h1{font-size:32px}}
+</style>
+</head>
+<body>
+
+<header>
+<b>☕ Cafe <span>Rubi World</span></b>
+<div><a href="#menu">Menu</a><a href="#about">About</a><a href="#book">Book Table</a></div>
+</header>
+
+<div class="hero">
+<p>⭐ 4.8 | 166 Reviews | Open Till 11 PM</p>
+<h1>Warm, Cozy Cafe<br><span>With Famous Purple<br>Ube Latte</span></h1>
+<p>Soothing Music • Cozy Ambiance • Fresh & Tasty Food</p>
+<a class="btn" href="#book">Book A Table →</a>
+<a class="btn2" href="#menu">View Menu</a>
+</div>
+
+<div class="section">
+<h2>Why People Love Us ❤️</h2>
+<p class="sub">Visitors highlight our unique drinks & cozy vibe</p>
+<div class="badges">
+<div class="badge">💜 Purple Ube Latte - Must Try</div>
+<div class="badge">🔥 Sizzling Brownie</div>
+<div class="badge">🎵 Soothing Music</div>
+<div class="badge">🛋️ Warm & Cozy</div>
+</div>
+</div>
+
+<div class="section" id="menu">
+<h2>Our Famous Menu 🍽️</h2>
+<p class="sub">Fresh, Strong Coffee & Tasty Food</p>
+<div class="menu">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=800">
+<div><h3>💜 Purple Ube Latte</h3><p>Our signature - Unique, Creamy & Instagram Famous</p><div class="price">₹220 <a href="https://wa.me/919999999999?text=Hi! I want Purple Ube Latte">Order →</a></div></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=800">
+<div><h3>🔥 Sizzling Brownie With Ice Cream</h3><p>Hot brownie + Cold ice cream - Best Combo</p><div class="price">₹280 <a href="https://wa.me/919999999999?text=Hi! I want Sizzling Brownie">Order →</a></div></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800">
+<div><h3>🧀 Paneer Satay</h3><p>Soft Paneer, Spicy & Tasty Starter</p><div class="price">₹240 <a href="https://wa.me/919999999999?text=Hi! I want Paneer Satay">Order →</a></div></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800">
+<div><h3>☕ Strong Aromatic Coffee</h3><p>Freshly Brewed - Strong & Aromatic</p><div class="price">₹180 <a href="https://wa.me/919999999999?text=Hi! I want Coffee">Order →</a></div></div>
+</div>
+</div>
+</div>
+
+<div class="section" id="about">
+<div class="about">
+<h2>About Cafe Rubi World</h2>
+<p style="margin:12px 0;opacity:.85">A cozy escape in the city. Warm lights, good music, and food that feels like home.</p>
+<h1 style="font-size:36px">4.8 ⭐⭐⭐⭐⭐</h1>
+<p>166 Happy Reviews on Google</p>
+<div class="reviews">
+<div class="review">"The coffee was strong and aromatic, and the food was fresh & tasty." - Visitor</div>
+<div class="review">"Warm and cozy ambiance with soothing music. Loved Purple Latte!" - Visitor</div>
+</div>
+</div>
+</div>
+
+<div class="section" id="book">
+<h2>Book Your Table 📅</h2>
+<p class="sub">Fill this - Booking directly goes on WhatsApp</p>
+<form onsubmit="book(event)">
+<input id="name" placeholder="Your Name" required>
+<input id="phone" placeholder="Phone Number" required>
+<input type="date" id="date" required>
+<select id="time"><option>11 AM - 1 PM</option><option>1 PM - 4 PM</option><option>4 PM - 7 PM</option><option>7 PM - 11 PM</option></select>
+<select id="people"><option>2 People</option><option>4 People</option><option>6 People</option><option>Family / Group</option></select>
+<button class="btn" style="width:100%">Confirm Booking on WhatsApp →</button>
+</form>
+</div>
+
+<footer>
+<h3>Cafe Rubi World</h3>
+<p style="margin:10px 0">Open Daily : 11 AM - 11 PM | ₹200-600 For Two</p>
+<a href="tel:+919999999999">📞 Call Cafe</a> • <a href="https://maps.google.com/?q=Cafe+Rubi+World">📍 Get Directions</a>
+<p style="margin-top:15px;opacity:.6;font-size:12px">Demo Website Made By Amol Kadam - Flutter / Web Developer</p>
+</footer>
+
+<script>
+function book(e){
+e.preventDefault();
+let msg = "Hi Cafe Rubi World! I want to Book Table%0AName: "+document.getElementById('name').value+"%0APhone: "+document.getElementById('phone').value+"%0ADate: "+document.getElementById('date').value+"%0ATime: "+document.getElementById('time').value+"%0APeople: "+document.getElementById('people').value;
+window.open("https://wa.me/919999999999?text="+msg);
+}
+</script>
+</body>
+</html>
